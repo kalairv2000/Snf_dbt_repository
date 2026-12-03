@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: payment_method
+    description: "Cleaned payment records from raw_payments"
+    columns:
+      - name: payment_id
+        tests:
+          - unique
+          - not_null
+      - name: status
+        tests: 
+          - not_null
+          
+
+  - name: product_category
+    description: "Cleaned product data from raw_products"
+    columns:
+      - name: product_id
+        tests:
+          - unique
+          - not_null
+
