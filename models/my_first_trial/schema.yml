@@ -8,9 +8,14 @@ models:
         tests:
           - unique
           - not_null
+    
+      - name: payment_method
+        tests:
+            - not_null
+
       - name: status
         tests: 
-          - not_null
+            - not_null
           
 
   - name: product_category
